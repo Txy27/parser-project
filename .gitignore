@@ -1,0 +1,11 @@
+# 忽略临时文件
+tmpfile
+# 忽略编译生成的可执行文件
+main
+# 忽略编译生成的目标文件（.o 后缀）
+*.o
+# 忽略静态库和动态库文件
+libparser.a
+libparser.so
+# 忽略 GDB 生成的核心转储文件（后续 GDB 调试会用到）
+core
